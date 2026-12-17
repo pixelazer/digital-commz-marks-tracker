@@ -1,4 +1,4 @@
-# Run this to see your percentile are a graph of your marks
+# Run this to see your percentile and a graph of your marks
 
 ## We have support for
 - **DC** : Run skript.py
